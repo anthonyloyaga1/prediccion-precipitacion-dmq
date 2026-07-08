@@ -1,0 +1,15 @@
+requests
+numpy
+pandas
+xarray
+netCDF4
+dask
+rasterio
+scipy
+matplotlib
+seaborn
+cdsapi
+torch
+optuna
+xgboost
+shap
